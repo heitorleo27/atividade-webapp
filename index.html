@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guia de Países — Meu Primeiro WebApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <h1>Guia de Países</h1>
+        <p class="subtitle">Descubra países, veja bandeira, capital e localização</p>
+      </div>
+      <div class="controls">
+        <form id="search-form" class="search-form" aria-label="Buscar país">
+          <input id="country-input" type="text" placeholder="Digite o nome de um país" autocomplete="off" />
+          <button id="search-btn" type="submit" class="btn">Buscar</button>
+        </form>
+        <button id="random-btn" class="btn outline">Que país quer conhecer hoje?</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <div id="status" class="status visually-hidden">Carregando países…</div>
+
+      <section id="results" class="results" aria-live="polite">
+        <!-- cards injetados pelo JS -->
+      </section>
+
+      <div id="empty" class="empty hidden">
+        <p>Nenhum país encontrado. Tente outro nome.</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Feito por você — Dados via <a href="https://restcountries.com/" target="_blank" rel="noopener">REST Countries API</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
